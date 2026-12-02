@@ -4,7 +4,7 @@
 //  - Paper cream background (#F5F2EC), forest green primary (#3B4A38).
 //  - Newsreader serif headings with italic accent words, Inter body,
 //    Geist Mono for eyebrows + monetary/time-like values.
-//  - Brand lockup: a 32px green disc with an italic "t" and a tea-dot,
+//  - Brand lockup: a 32px green disc with a bold italic "l" and a dot (same as Logo.tsx),
 //    next to the "Lapacho" wordmark in Newsreader italic.
 //  - Info card on white surface with thin sand dividers between rows.
 //  - Dual CTAs (primary sage + secondary ghost with #C3CBBE border).
@@ -92,7 +92,7 @@ export function EmailLayout({
 /** Logo + wordmark on top of each email.
  *
  *  We render the disc as a CSS-only badge (no <img>) so it survives image
- *  blocking. The italic "t" + tea-dot is recreated inline. */
+ *  blocking. The bold italic "l" + dot from Logo.tsx is recreated inline. */
 function BrandLockup() {
   return (
     <Section style={{ paddingBottom: 36 }}>
@@ -112,21 +112,22 @@ function BrandLockup() {
                   lineHeight: '32px',
                   fontFamily: FONTS.serif,
                   fontStyle: 'italic',
-                  fontWeight: 500,
+                  fontWeight: 700,
                   fontSize: 18,
+                  textIndent: -2,
                   position: 'relative',
                 }}
               >
-                t
+                l
                 <span
                   style={{
                     position: 'absolute',
-                    width: 3.5,
-                    height: 3.5,
+                    width: 2.5,
+                    height: 2.5,
                     borderRadius: 999,
                     background: COLORS.surface,
-                    right: 8,
-                    top: 13,
+                    left: 17.75,
+                    top: 17.25,
                   }}
                 />
               </div>
@@ -180,20 +181,22 @@ function FounderFooter() {
                   lineHeight: '16px',
                   fontFamily: FONTS.serif,
                   fontStyle: 'italic',
-                  fontSize: 10,
+                  fontWeight: 700,
+                  fontSize: 9,
+                  textIndent: -1,
                   position: 'relative',
                 }}
               >
-                t
+                l
                 <span
                   style={{
                     position: 'absolute',
-                    width: 2,
-                    height: 2,
+                    width: 1.5,
+                    height: 1.5,
                     borderRadius: 999,
                     background: COLORS.surface,
-                    right: 3.5,
-                    top: 7,
+                    left: 8.75,
+                    top: 8.5,
                   }}
                 />
               </div>
