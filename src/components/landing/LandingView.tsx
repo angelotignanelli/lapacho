@@ -86,7 +86,7 @@ function Nav({
           Lapacho
         </a>
         <div
-          className="hidden md:flex gap-7 items-center text-text-muted"
+          className="hidden md:flex gap-7 items-center text-text-muted md:ml-10 lg:ml-0"
           style={{ fontSize: 14 }}
         >
           <button onClick={() => onScrollTo('funciona')} className="hover:text-text cursor-pointer transition-colors">Cómo funciona</button>
@@ -112,8 +112,8 @@ function LogoMark() {
   return (
     <svg width="28" height="28" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" className="flex-shrink-0">
       <circle cx="32" cy="32" r="32" fill="#3B4A38" />
-      <text x="20" y="48" fontFamily="Newsreader, Georgia, serif" fontSize="34" fontStyle="italic" fontWeight="500" fill="#FFFFFF">t</text>
-      <circle cx="42" cy="42" r="2.6" fill="#FFFFFF" />
+      <text x="30" y="45" textAnchor="middle" fontFamily="Newsreader, Georgia, serif" fontSize="35" fontStyle="italic" fontWeight="700" fill="#FFFFFF">l</text>
+      <circle cx="38" cy="37" r="2.2" fill="#FFFFFF" />
     </svg>
   )
 }
