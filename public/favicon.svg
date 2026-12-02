@@ -8,11 +8,12 @@
      splash, share previews). -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <rect width="64" height="64" rx="14" fill="#3B4A38"/>
-  <text x="25" y="48"
+  <text x="30" y="45"
+        text-anchor="middle"
         font-family="Newsreader, Georgia, serif"
-        font-size="34"
+        font-size="35"
         font-style="italic"
-        font-weight="500"
+        font-weight="700"
         fill="#F5F2EC">l</text>
-  <circle cx="36" cy="42" r="2.6" fill="#F5F2EC"/>
+  <circle cx="38" cy="41" r="2.2" fill="#F5F2EC"/>
 </svg>

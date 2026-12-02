@@ -42,17 +42,18 @@ export default function Logo({ variant = 'full', size = 28, inverse = false, cla
         >
           <circle cx="32" cy="32" r="32" fill={fill} stroke={stroke} strokeWidth={inverse ? 2 : 0} />
           <text
-            x="25"
-            y="48"
+            x="30"
+            y="45"
+            textAnchor="middle"
             fontFamily="Newsreader, Georgia, serif"
-            fontSize="34"
+            fontSize="35"
             fontStyle="italic"
-            fontWeight="500"
+            fontWeight="700"
             fill={fg}
           >
             l
           </text>
-          <circle cx="36" cy="42" r="2.6" fill={fg} />
+          <circle cx="38" cy="41" r="2.2" fill={fg} />
         </svg>
       )}
       {variant !== 'mark' && (
