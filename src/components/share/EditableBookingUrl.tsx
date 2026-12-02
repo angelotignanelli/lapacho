@@ -19,7 +19,7 @@ interface Props {
 /**
  * URL row for the "Mi link" surfaces with inline slug editing.
  *
- * Renders `https://tecito.com.ar/p/<slug || code>` and a "Copiar" button.
+ * Renders `https://lapacho.app/p/<slug || code>` and a "Copiar" button.
  * Clicking the pencil flips the row into an editor: a controlled input
  * showing just the slug portion (the base URL stays as a visual prefix
  * so the doctor reads the full address while typing). Save calls

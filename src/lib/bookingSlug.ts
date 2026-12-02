@@ -22,7 +22,7 @@ const SLUG_RE = /^[a-z0-9]([a-z0-9-]{1,38}[a-z0-9])?$/
 const RESERVED = new Set([
   'admin', 'api', 'app', 'auth', 'login', 'signup', 'cancel',
   'legal', 'seguridad', 'about', 'blog', 'p', 'home', 'panel',
-  'tecito', 'soporte', 'help', 'ayuda',
+  'lapacho', 'soporte', 'help', 'ayuda',
 ])
 
 export interface SlugValidation {

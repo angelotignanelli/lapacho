@@ -27,14 +27,14 @@
   "redirects": [
     {
       "source": "/",
-      "has": [{ "type": "host", "value": "tecito-topaz.vercel.app" }],
-      "destination": "https://tecito.com.ar/",
+      "has": [{ "type": "host", "value": "(tecito-topaz|lapacho-topaz|panel-medico-pied).vercel.app" }],
+      "destination": "https://lapacho.app/",
       "permanent": true
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "tecito-topaz.vercel.app" }],
-      "destination": "https://tecito.com.ar/:path*",
+      "has": [{ "type": "host", "value": "(tecito-topaz|lapacho-topaz|panel-medico-pied).vercel.app" }],
+      "destination": "https://lapacho.app/:path*",
       "permanent": true
     }
   ],

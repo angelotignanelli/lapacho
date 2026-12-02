@@ -230,14 +230,14 @@ export default function PublicBookingPage({ bookingCode }: Props) {
                 baseline, which made the wordmark read as visually
                 higher than the mono "Conexión segura" text on the
                 right. */}
-            <a href="/" className="cursor-pointer inline-flex items-center leading-none" aria-label="Volver a Tecito">
+            <a href="/" className="cursor-pointer inline-flex items-center leading-none" aria-label="Volver a Lapacho">
               <Logo variant="full" size={22} />
             </a>
             <div
               className="hidden sm:block text-[11px] text-text-hint"
               style={{ fontFamily: 'var(--font-mono)' }}
             >
-              tecito.com.ar/p/{doctor.booking_slug || bookingCode}
+              lapacho.app/p/{doctor.booking_slug || bookingCode}
             </div>
           </div>
           <div

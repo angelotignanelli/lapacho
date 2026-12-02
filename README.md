@@ -2,7 +2,7 @@
 
 SaaS platform for medical professionals to manage appointments, patients, and a WhatsApp booking bot.
 
-**Live demo:** https://panel-medico-pied.vercel.app
+**Live demo:** https://lapacho.app
 
 ## Stack
 

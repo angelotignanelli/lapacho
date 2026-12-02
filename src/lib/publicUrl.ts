@@ -3,8 +3,8 @@
  * patient booking pages, ICS calendar feeds, etc.
  *
  * We avoid `window.location.origin` for those URLs because doctors might be
- * browsing the dashboard from `tecito-topaz.vercel.app` (the technical Vercel
- * URL) instead of `tecito.com.ar` (the brand). Sharing the technical URL
+ * browsing the dashboard from `lapacho.app` (the technical Vercel
+ * URL) instead of `lapacho.app` (the brand). Sharing the technical URL
  * leaks our infrastructure and can break if we ever rename the project.
  *
  * Order of precedence:
@@ -12,7 +12,7 @@
  *   2. `window.location.origin` for local dev (localhost), so the dev
  *      workflow still works without setting env vars locally.
  *
- * In production this should ALWAYS resolve to `https://tecito.com.ar` (no
+ * In production this should ALWAYS resolve to `https://lapacho.app` (no
  * trailing slash).
  */
 export function getPublicBaseUrl(): string {

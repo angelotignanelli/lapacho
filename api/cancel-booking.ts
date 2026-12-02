@@ -19,7 +19,7 @@ import { createHmac } from 'node:crypto'
 const SUPABASE_URL = (process.env.SUPABASE_URL ?? '').trim()
 const SUPABASE_SERVICE_ROLE_KEY = (process.env.SUPABASE_SERVICE_ROLE_KEY ?? '').trim()
 const CANCEL_TOKEN_SECRET = (process.env.CANCEL_TOKEN_SECRET ?? '').trim()
-const PUBLIC_SITE_URL = (process.env.PUBLIC_SITE_URL ?? 'https://tecito.com.ar').trim()
+const PUBLIC_SITE_URL = (process.env.PUBLIC_SITE_URL ?? 'https://lapacho.app').trim()
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 let _admin: any = null

@@ -427,7 +427,7 @@ function Dashboard({ onLogout }: { onLogout: () => void }) {
   // should close it cleanly instead of escaping.
   useEffect(() => {
     if (!showPlans && !paywall) return
-    window.history.pushState({ tecitoModal: true }, '', window.location.href)
+    window.history.pushState({ lapachoModal: true }, '', window.location.href)
     const onPop = () => {
       setShowPlans(false)
       setPaywall(null)

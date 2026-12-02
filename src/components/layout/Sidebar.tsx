@@ -49,7 +49,7 @@ export default function Sidebar({ activeView, onNavigate, agendaBadge, onLogout,
   }, [])
 
   const isOrg = !!currentOrg
-  const displayName = isOrg ? currentOrg.name : (doctorName || 'Tecito')
+  const displayName = isOrg ? currentOrg.name : (doctorName || 'Lapacho')
   const displaySub = isOrg ? (isOrgAdmin ? 'Admin' : 'Miembro') : (doctorSub || 'Personal')
   const initials = isOrg
     ? currentOrg.name[0].toUpperCase()

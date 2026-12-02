@@ -1,4 +1,4 @@
-# Tecito — guía para Claude (y para vos)
+# Lapacho — guía para Claude (y para vos)
 
 Notas operativas que conviene tener a mano antes de tocar el código.
 Ordenadas por orden de "qué pasa más seguido al modificar el repo".
@@ -13,7 +13,7 @@ Ordenadas por orden de "qué pasa más seguido al modificar el repo".
 - **Serverless**: Vercel (`/api/*.ts`) para todo lo que necesita un Node
   runtime: mails (Resend), MercadoPago webhooks, cron de recordatorios,
   cron de expirar planes.
-- **Mails**: Resend, dominio `tecito.com.ar`. Templates en `/emails/*.tsx`
+- **Mails**: Resend, dominio `lapacho.app`. Templates en `/emails/*.tsx`
   con React Email, pre-compilados a HTML por `scripts/build-emails.ts`
   hacia `/api/_compiled-emails/*.html` (Vercel los empaqueta vía
   `functions.includeFiles`).
@@ -129,7 +129,7 @@ regenerar inmediato.
 No hay integración con WhatsApp Business API hoy. Los botones
 `💬 WhatsApp` que hay (en agenda, MyLink, PatientPanel) abren
 `wa.me/?text=...` desde el navegador del doctor — el mensaje sale de
-su WhatsApp personal, NO por Tecito. La copy de la landing, BookingModal,
+su WhatsApp personal, NO por Lapacho. La copy de la landing, BookingModal,
 plans, terms y security está alineada con esto. **No prometer
 recordatorios automáticos por WhatsApp** hasta que volvamos al tema
 (estimado: 1-2 meses cuando esté listo Monotributo + Meta verification).

@@ -1,14 +1,14 @@
-// Tecito brand mark + optional wordmark, reused across the app
+// Lapacho brand mark + optional wordmark, reused across the app
 // (sidebar, auth screens, onboarding, public booking pages, etc.).
 //
 // Three rendering modes:
-//   - 'mark'      → just the green circle with the italic "t·"
-//   - 'wordmark'  → just the italic "Tecito" text in serif
+//   - 'mark'      → just the green circle with the italic "l·"
+//   - 'wordmark'  → just the italic "Lapacho" text in serif
 //   - 'full'      → mark + wordmark side by side (default)
 //
 // The mark and wordmark colors track --color-primary by default so
 // org theming stays consistent. Pass `inverse` for use on dark
-// backgrounds (the mark gets a transparent fill with white "t").
+// backgrounds (the mark gets a transparent fill with white "l").
 
 interface Props {
   variant?: 'mark' | 'wordmark' | 'full'
@@ -42,7 +42,7 @@ export default function Logo({ variant = 'full', size = 28, inverse = false, cla
         >
           <circle cx="32" cy="32" r="32" fill={fill} stroke={stroke} strokeWidth={inverse ? 2 : 0} />
           <text
-            x="20"
+            x="25"
             y="48"
             fontFamily="Newsreader, Georgia, serif"
             fontSize="34"
@@ -50,9 +50,9 @@ export default function Logo({ variant = 'full', size = 28, inverse = false, cla
             fontWeight="500"
             fill={fg}
           >
-            t
+            l
           </text>
-          <circle cx="42" cy="42" r="2.6" fill={fg} />
+          <circle cx="36" cy="42" r="2.6" fill={fg} />
         </svg>
       )}
       {variant !== 'mark' && (
@@ -67,7 +67,7 @@ export default function Logo({ variant = 'full', size = 28, inverse = false, cla
             fontWeight: 500,
           }}
         >
-          Tecito
+          Lapacho
         </span>
       )}
     </span>

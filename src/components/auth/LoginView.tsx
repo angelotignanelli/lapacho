@@ -19,7 +19,7 @@ export default function LoginView({ onLoginSuccess, onGoToRegister }: Props) {
   // localStorage so the checkbox remembers its own state next visit.
   const [rememberMe, setRememberMe] = useState(() => {
     return typeof window !== 'undefined'
-      ? localStorage.getItem('tecito_remember_me') !== 'false'
+      ? localStorage.getItem('lapacho_remember_me') !== 'false'
       : true
   })
 
@@ -37,7 +37,7 @@ export default function LoginView({ onLoginSuccess, onGoToRegister }: Props) {
     }
     setForgotLoading(true)
     // Use the canonical URL, not window.location.origin, so the recovery
-    // email link always points at tecito.com.ar even if the doctor is
+    // email link always points at lapacho.app even if the doctor is
     // currently using the *.vercel.app technical URL.
     const { error } = await supabase.auth.resetPasswordForEmail(trimmed, {
       redirectTo: getPublicBaseUrl(),
@@ -68,7 +68,7 @@ export default function LoginView({ onLoginSuccess, onGoToRegister }: Props) {
     }
 
     // Persist the checkbox preference for next visit
-    localStorage.setItem('tecito_remember_me', String(rememberMe))
+    localStorage.setItem('lapacho_remember_me', String(rememberMe))
 
     // If user does NOT want to be remembered, wipe Supabase auth tokens from
     // localStorage when the tab closes. sessionStorage would also be wiped, but
@@ -113,7 +113,7 @@ export default function LoginView({ onLoginSuccess, onGoToRegister }: Props) {
             type="email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            placeholder="dra.carrizo@tecito.com.ar"
+            placeholder="dra.carrizo@lapacho.app"
             className="w-full px-3.5 py-[11px] rounded-[10px] border border-gray-border-2 bg-surface text-[14px] text-text focus:border-primary-mid"
           />
         </div>

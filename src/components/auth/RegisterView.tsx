@@ -158,7 +158,7 @@ export default function RegisterView({ onRegisterSuccess, onGoToLogin }: Props) 
             type="email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            placeholder="dra.carrizo@tecito.com.ar"
+            placeholder="dra.carrizo@lapacho.app"
             className="w-full px-3.5 py-[11px] rounded-[10px] border border-gray-border-2 bg-surface text-[14px] text-text focus:border-primary-mid"
           />
         </div>

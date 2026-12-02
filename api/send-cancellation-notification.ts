@@ -21,11 +21,11 @@ import { join } from 'node:path'
 const SUPABASE_URL = (process.env.SUPABASE_URL ?? '').trim()
 const SUPABASE_SERVICE_ROLE_KEY = (process.env.SUPABASE_SERVICE_ROLE_KEY ?? '').trim()
 const RESEND_API_KEY = (process.env.RESEND_API_KEY ?? '').trim()
-const PUBLIC_SITE_URL = (process.env.PUBLIC_SITE_URL ?? 'https://tecito.com.ar').trim()
+const PUBLIC_SITE_URL = (process.env.PUBLIC_SITE_URL ?? 'https://lapacho.app').trim()
 const BOOKING_WEBHOOK_SECRET = (process.env.BOOKING_WEBHOOK_SECRET ?? '').trim()
 
-const FROM = 'Tecito <hola@tecito.com.ar>'
-const REPLY_TO = 'hola@tecito.com.ar'
+const FROM = 'Lapacho <hola@lapacho.app>'
+const REPLY_TO = 'hola@lapacho.app'
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 let _admin: any = null

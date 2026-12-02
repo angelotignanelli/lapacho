@@ -30,9 +30,9 @@ const SUPABASE_SERVICE_ROLE_KEY = (process.env.SUPABASE_SERVICE_ROLE_KEY ?? '').
 const RESEND_API_KEY = (process.env.RESEND_API_KEY ?? '').trim()
 const CANCEL_TOKEN_SECRET = (process.env.CANCEL_TOKEN_SECRET ?? '').trim()
 const CRON_SECRET = (process.env.CRON_SECRET ?? '').trim()
-const PUBLIC_SITE_URL = (process.env.PUBLIC_SITE_URL ?? 'https://tecito.com.ar').trim()
+const PUBLIC_SITE_URL = (process.env.PUBLIC_SITE_URL ?? 'https://lapacho.app').trim()
 
-const FROM_PATIENT = 'Tecito <hola@tecito.com.ar>'
+const FROM_PATIENT = 'Lapacho <hola@lapacho.app>'
 
 // ─── Lazy clients ────────────────────────────────────────────────────────────
 

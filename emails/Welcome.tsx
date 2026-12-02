@@ -1,12 +1,12 @@
-// Mail 04 — Welcome to Tecito (sent on doctor signup).
+// Mail 04 — Welcome to Lapacho (sent on doctor signup).
 //
 // Triggers: a new profile is created (post-signup, after the doctor lands on
 // their onboarding page).
 //
-// Subject: "Bienvenido a Tecito · 3 pasos para arrancar"
+// Subject: "Bienvenido a Lapacho · 3 pasos para arrancar"
 //
 // Body shape:
-//   - Eyebrow "Bienvenido a Tecito"
+//   - Eyebrow "Bienvenido a Lapacho"
 //   - Heading "Por fin, una agenda tranquila." (italic "tranquila")
 //   - Body with greeting + 5-minute promise
 //   - Step card (3 numbered rows: 01 active in sage, 02-03 muted)
@@ -31,8 +31,8 @@ import {
 
 export function Welcome() {
   return (
-    <EmailLayout preheader="Bienvenido a Tecito · 3 pasos para arrancar">
-      <Eyebrow>Bienvenido a Tecito</Eyebrow>
+    <EmailLayout preheader="Bienvenido a Lapacho · 3 pasos para arrancar">
+      <Eyebrow>Bienvenido a Lapacho</Eyebrow>
 
       <Heading>
         Por fin, una agenda<br />
@@ -63,7 +63,7 @@ export function Welcome() {
           isLast
           number="03"
           title="Atender"
-          description="Tus pacientes reservan solos, Tecito recuerda y confirma. Vos atendés."
+          description="Tus pacientes reservan solos, Lapacho recuerda y confirma. Vos atendés."
         />
       </InfoCard>
 
@@ -74,7 +74,7 @@ export function Welcome() {
 
       <FounderSignoff
         message="Si te trabás con algo, contestame este mail. Te respondo yo."
-        name="Angelo, fundador de Tecito"
+        name="Angelo, fundador de Lapacho"
       />
     </EmailLayout>
   )

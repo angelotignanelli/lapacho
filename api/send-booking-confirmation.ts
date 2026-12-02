@@ -73,11 +73,11 @@ function buildIcs(evt: IcsEvent): string {
   const lines: string[] = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//Tecito//Booking Confirmation//ES',
+    'PRODID:-//Lapacho//Booking Confirmation//ES',
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
     'BEGIN:VEVENT',
-    `UID:${evt.uid}@tecito.com.ar`,
+    `UID:${evt.uid}@lapacho.app`,
     `DTSTAMP:${icsNowStamp()}`,
     `DTSTART:${icsUtcStamp(evt.date, evt.time, 0)}`,
     `DTEND:${icsUtcStamp(evt.date, evt.time, evt.durationMin)}`,
@@ -86,10 +86,10 @@ function buildIcs(evt: IcsEvent): string {
   if (evt.description) lines.push(icsFoldLine(`DESCRIPTION:${icsEscape(evt.description)}`))
   if (evt.location) lines.push(icsFoldLine(`LOCATION:${icsEscape(evt.location)}`))
   // ORGANIZER is optional in PUBLISH but Gmail uses it to render "from".
-  // Fall back to the Tecito brand mailbox when the doctor doesn't have an
+  // Fall back to the Lapacho brand mailbox when the doctor doesn't have an
   // email on file so the parser still gets a valid mailto.
-  const organizerEmail = evt.organizerEmail || 'hola@tecito.com.ar'
-  const organizerName = evt.organizerName || 'Tecito'
+  const organizerEmail = evt.organizerEmail || 'hola@lapacho.app'
+  const organizerName = evt.organizerName || 'Lapacho'
   lines.push(icsFoldLine(`ORGANIZER;CN=${icsEscape(organizerName)}:mailto:${organizerEmail}`))
   lines.push('STATUS:CONFIRMED', 'TRANSP:OPAQUE', 'SEQUENCE:0')
   if (evt.withReminders) {
@@ -107,7 +107,7 @@ function buildIcs(evt: IcsEvent): string {
 const SUPABASE_URL = (process.env.SUPABASE_URL ?? '').trim()
 const SUPABASE_SERVICE_ROLE_KEY = (process.env.SUPABASE_SERVICE_ROLE_KEY ?? '').trim()
 const RESEND_API_KEY = (process.env.RESEND_API_KEY ?? '').trim()
-const PUBLIC_SITE_URL = (process.env.PUBLIC_SITE_URL ?? 'https://tecito.com.ar').trim()
+const PUBLIC_SITE_URL = (process.env.PUBLIC_SITE_URL ?? 'https://lapacho.app').trim()
 const CANCEL_TOKEN_SECRET = (process.env.CANCEL_TOKEN_SECRET ?? '').trim()
 // Optional shared secret used to authenticate the Supabase DB Webhook. When
 // the env var is set, every request must carry the same value in the
@@ -116,11 +116,11 @@ const CANCEL_TOKEN_SECRET = (process.env.CANCEL_TOKEN_SECRET ?? '').trim()
 // client-side fetch (no header) is still firing.
 const BOOKING_WEBHOOK_SECRET = (process.env.BOOKING_WEBHOOK_SECRET ?? '').trim()
 
-// Resend verified the root domain — DKIM lives at resend._domainkey.tecito.com.ar
-// and the API key is scoped to tecito.com.ar. Keep the visible From on the root
-// so they match; send.tecito.com.ar exists only as Resend's MX/SPF envelope.
-const FROM = 'Tecito <hola@tecito.com.ar>'
-const REPLY_TO = 'hola@tecito.com.ar'
+// Resend verified the root domain — DKIM lives at resend._domainkey.lapacho.app
+// and the API key is scoped to lapacho.app. Keep the visible From on the root
+// so they match; send.lapacho.app exists only as Resend's MX/SPF envelope.
+const FROM = 'Lapacho <hola@lapacho.app>'
+const REPLY_TO = 'hola@lapacho.app'
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 let _admin: any = null
@@ -377,7 +377,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
         coverage,
         cancelUrl,
         footerMessage:
-          'Reservaste un turno con un profesional que usa Tecito. Si tenés una duda médica, escribíle directamente al consultorio. Para todo lo demás, contestá este mail.',
+          'Reservaste un turno con un profesional que usa Lapacho. Si tenés una duda médica, escribíle directamente al consultorio. Para todo lo demás, contestá este mail.',
       })
 
       const ics = buildIcs({
@@ -436,7 +436,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
         // where they can edit / move it. The Dashboard reads ?turno on mount.
         reschedulePath: turnoUrl,
         footerMessage:
-          'Estás recibiendo esto porque usás Tecito para gestionar tu agenda. Podés silenciar las notificaciones desde tu panel o escribirnos.',
+          'Estás recibiendo esto porque usás Lapacho para gestionar tu agenda. Podés silenciar las notificaciones desde tu panel o escribirnos.',
       })
 
       const { error: sendErr } = await resend().emails.send({

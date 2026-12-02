@@ -1,5 +1,5 @@
-// Tecito landing page. Static marketing site recreated from the design
-// handoff in design_handoff_tecito_landing/. Single-file by design — the
+// Lapacho landing page. Static marketing site recreated from the design
+// handoff in design_handoff_lapacho_landing/. Single-file by design — the
 // content is heavily section-based but largely linear, so splitting into
 // many tiny components hurts readability more than it helps. Subcomponents
 // inline at the bottom for the truly repeated bits (FAQ accordion).
@@ -83,7 +83,7 @@ function Nav({
           }}
         >
           <LogoMark />
-          Tecito
+          Lapacho
         </a>
         <div
           className="hidden md:flex gap-7 items-center text-text-muted"
@@ -221,7 +221,7 @@ function HeroVisual() {
           boxShadow: '0 30px 80px -40px rgba(30, 25, 15, 0.25), 0 4px 12px -8px rgba(30,25,15,0.06)',
         }}
       >
-        <MiniChrome url="tecito.com.ar/agenda" />
+        <MiniChrome url="lapacho.app/agenda" />
         <div className="p-[18px] pb-[22px] h-full flex flex-col">
           <div className="flex items-baseline justify-between mb-3.5">
             <div>
@@ -252,7 +252,7 @@ function HeroVisual() {
           boxShadow: '0 30px 80px -40px rgba(30, 25, 15, 0.25), 0 4px 12px -8px rgba(30,25,15,0.06)',
         }}
       >
-        <MiniChrome url="turnos.tecito.com.ar/dra-carrizo" />
+        <MiniChrome url="turnos.lapacho.app/dra-carrizo" />
         <div className="p-[18px] h-full flex flex-col" style={{ paddingTop: 16 }}>
           <div style={{ fontFamily: 'var(--font-serif)', fontSize: 22, letterSpacing: '-0.5px' }}>Reservar turno</div>
           <div className="text-text-hint mt-0.5" style={{ fontSize: 11 }}>Dra. Andrea Carrizo · Clínica</div>
@@ -399,7 +399,7 @@ function HowItWorks() {
   return (
     <section id="funciona" style={{ padding: '96px 0', scrollMarginTop: 80 }}>
       <div className="max-w-[1180px] mx-auto px-8">
-        <SectionHead eyebrow="Cómo funciona" headBefore="Tres pasos. Cero " headItalic="complicaciones." sub="Configurás una vez, y Tecito se ocupa del resto. Tus pacientes ven solo los horarios que vos habilitaste." />
+        <SectionHead eyebrow="Cómo funciona" headBefore="Tres pasos. Cero " headItalic="complicaciones." sub="Configurás una vez, y Lapacho se ocupa del resto. Tus pacientes ven solo los horarios que vos habilitaste." />
         <div className="grid lg:grid-cols-3 grid-cols-1 gap-6">
           <Step num="01" tag="Crear consultorio" title="Armá tu consultorio en minutos" body="Cargá tus servicios, horarios de atención, obras sociales y profesionales. Recibís un link único para compartir.">
             <div
@@ -407,13 +407,13 @@ function HowItWorks() {
               style={{ border: '1px dashed var(--color-gray-border-2)', borderRadius: 12, fontFamily: 'var(--font-mono)', fontSize: 13 }}
             >
               <span style={{ filter: 'grayscale(1) opacity(0.6)' }}>🔗</span>
-              tu-consultorio.tecito.com.ar
+              tu-consultorio.lapacho.app
             </div>
           </Step>
           <Step num="02" tag="Compartir link" title="Tus pacientes reservan solos" body="Eligen día, horario y profesional desde el navegador. Sin instalar nada, sin crear cuentas, en menos de un minuto.">
             <MiniCalendar />
           </Step>
-          <Step num="03" tag="Atender" title="Vos atendés, Tecito recuerda" body="Confirmación instantánea por mail con archivo de calendario. Recordatorios y agenda siempre actualizada — sin tener que avisar a cada paciente a mano.">
+          <Step num="03" tag="Atender" title="Vos atendés, Lapacho recuerda" body="Confirmación instantánea por mail con archivo de calendario. Recordatorios y agenda siempre actualizada — sin tener que avisar a cada paciente a mano.">
             <div
               className="px-4 py-3.5 text-primary"
               style={{ background: 'var(--color-primary-light)', border: '1px solid var(--color-primary-mid)', borderRadius: 14, fontSize: 12, lineHeight: 1.5, maxWidth: 200 }}
@@ -559,7 +559,7 @@ function PatientMockup() {
               contraseñas, sin formularios eternos.
             </p>
             <div className="mt-7">
-              <MockupItem num="01" title="Tu link, tu marca" body="tu-consultorio.tecito.com.ar — con tu logo, tus colores, tu información profesional." first />
+              <MockupItem num="01" title="Tu link, tu marca" body="tu-consultorio.lapacho.app — con tu logo, tus colores, tu información profesional." first />
               <MockupItem num="02" title="Calendario en vivo" body="Solo ven los horarios reales que tenés disponibles. Si reservás un turno desde tu panel, desaparece de la web al instante." />
               <MockupItem num="03" title="Confirmación inmediata" body="Reciben un mail con la dirección, hora, archivo de calendario y un link para cancelar si no van a poder venir." />
             </div>
@@ -706,7 +706,7 @@ function Testimonials() {
       initials: 'AC', name: 'Dra. Andrea Carrizo', role: 'CARDIOLOGÍA · CABA',
     },
     {
-      text: 'Tengo 4 médicos en la clínica y cada uno con sus horarios y obras sociales distintas. Tecito lo organiza todo en una sola agenda.',
+      text: 'Tengo 4 médicos en la clínica y cada uno con sus horarios y obras sociales distintas. Lapacho lo organiza todo en una sola agenda.',
       initials: 'MT', name: 'Mariano Tort', role: 'DIRECTOR · CENTRO PUEYRREDÓN',
     },
     {
@@ -931,7 +931,7 @@ function Plan({
    ────────────────────────────────────────────────────────────────── */
 function Faq() {
   const items = [
-    { q: '¿Necesito instalar algo?', a: 'No. Tecito funciona desde cualquier navegador — computadora, tablet o celular. Tus pacientes tampoco descargan nada: solo abren el link que les pasás.' },
+    { q: '¿Necesito instalar algo?', a: 'No. Lapacho funciona desde cualquier navegador — computadora, tablet o celular. Tus pacientes tampoco descargan nada: solo abren el link que les pasás.' },
     { q: '¿Cómo se entera el paciente de su turno?', a: 'Apenas reserva, recibe un mail con la confirmación, la dirección del consultorio y un archivo de calendario (.ics) que carga el turno en su Google Calendar o iPhone con recordatorios automáticos. También le mandamos un recordatorio por mail el día anterior. Si no va a poder venir, tiene un link en el mismo mail para cancelar — y a vos te llega el aviso al instante.' },
     { q: '¿Puedo manejar varios profesionales en una misma agenda?', a: 'Sí. En el plan Consultorio podés tener hasta 5 profesionales, cada uno con sus horarios, servicios y obras sociales. Tu secretaría ve todas las agendas en una sola vista.' },
     { q: '¿Mis pacientes ven los horarios de los otros pacientes?', a: 'Nunca. Solo ven los horarios libres. Los datos de los pacientes existentes son privados y solo accesibles desde tu panel.' },
@@ -1014,7 +1014,7 @@ function FinalCta({ onGoToRegister }: { onGoToRegister: () => void }) {
         </p>
         <div className="flex gap-3 justify-center flex-wrap">
           <button onClick={onGoToRegister}><BtnPrimary withArrow>Probar 14 días gratis</BtnPrimary></button>
-          <a href="mailto:hola@tecito.com.ar"><BtnGhost>Hablar con ventas</BtnGhost></a>
+          <a href="mailto:hola@lapacho.app"><BtnGhost>Hablar con ventas</BtnGhost></a>
         </div>
       </div>
     </section>
@@ -1035,7 +1035,7 @@ function Footer({ onScrollTo }: { onScrollTo: (id: string) => void }) {
               style={{ fontFamily: 'var(--font-serif)', fontSize: 22, letterSpacing: '-0.4px', color: 'var(--color-primary)' }}
             >
               <LogoMark />
-              Tecito
+              Lapacho
             </div>
             <p className="text-text-hint mt-3" style={{ fontSize: 13, maxWidth: 260, lineHeight: 1.6 }}>
               La forma más calma de gestionar tu consultorio. Hecho en Argentina, para Argentina.
@@ -1049,7 +1049,7 @@ function Footer({ onScrollTo }: { onScrollTo: (id: string) => void }) {
           ]} />
           <FooterCol title="Empresa" items={[
             { label: 'Sobre nosotros', href: '/about.html' },
-            { label: 'Contacto', href: 'mailto:hola@tecito.com.ar' },
+            { label: 'Contacto', href: 'mailto:hola@lapacho.app' },
           ]} />
           <FooterCol title="Legal" items={[
             { label: 'Términos', href: '/terms.html' },
@@ -1061,8 +1061,8 @@ function Footer({ onScrollTo }: { onScrollTo: (id: string) => void }) {
           className="flex justify-between gap-4 flex-wrap text-text-hint pt-6"
           style={{ borderTop: '1px solid var(--color-gray-border)', fontSize: 12, fontFamily: 'var(--font-mono)' }}
         >
-          <span>© 2026 Tecito · Buenos Aires</span>
-          <span>hola@tecito.com.ar</span>
+          <span>© 2026 Lapacho · Buenos Aires</span>
+          <span>hola@lapacho.app</span>
         </div>
       </div>
     </footer>

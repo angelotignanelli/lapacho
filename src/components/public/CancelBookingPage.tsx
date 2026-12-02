@@ -61,7 +61,7 @@ export default function CancelBookingPage({ token }: Props) {
         })
       } catch {
         if (cancelled) return
-        setState({ kind: 'error', message: 'No pudimos conectar con Tecito. Probá de nuevo en un minuto.' })
+        setState({ kind: 'error', message: 'No pudimos conectar con Lapacho. Probá de nuevo en un minuto.' })
       }
     })()
     return () => {
@@ -86,7 +86,7 @@ export default function CancelBookingPage({ token }: Props) {
       }
       setState({ kind: 'done', apt })
     } catch {
-      setState({ kind: 'error', message: 'No pudimos conectar con Tecito.' })
+      setState({ kind: 'error', message: 'No pudimos conectar con Lapacho.' })
     }
   }
 
@@ -201,7 +201,7 @@ function Shell({ children }: { children: React.ReactNode }) {
             lineHeight: 1,
           }}
         >
-          Tecito
+          Lapacho
         </span>
       </nav>
       <main style={{ maxWidth: 560, margin: '0 auto', padding: '56px 24px 96px' }}>{children}</main>

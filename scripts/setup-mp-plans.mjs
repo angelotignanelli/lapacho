@@ -1,4 +1,4 @@
-// One-shot helper to create the MP preapproval_plans for Tecito.
+// One-shot helper to create the MP preapproval_plans for Lapacho.
 //
 // Usage:
 //   ACCESS_TOKEN="APP_USR-..." node scripts/setup-mp-plans.mjs
@@ -16,7 +16,7 @@ if (!ACCESS_TOKEN) {
   process.exit(1)
 }
 
-const BACK_URL = 'https://panel-medico-pied.vercel.app/planes?upgrade=success'
+const BACK_URL = 'https://lapacho.app/planes?upgrade=success'
 
 async function createPlan({ reason, amount }) {
   const res = await fetch('https://api.mercadopago.com/preapproval_plan', {
@@ -52,11 +52,11 @@ async function createPlan({ reason, amount }) {
 
 console.log('◇ Creando planes en MercadoPago…\n')
 
-const pro = await createPlan({ reason: 'Tecito Pro', amount: 18000 })
+const pro = await createPlan({ reason: 'Lapacho Pro', amount: 18000 })
 if (!pro) process.exit(1)
 console.log(`✓ Pro creado`)
 
-const clinic = await createPlan({ reason: 'Tecito Clinic', amount: 45000 })
+const clinic = await createPlan({ reason: 'Lapacho Clinic', amount: 45000 })
 if (!clinic) process.exit(1)
 console.log(`✓ Clinic creado\n`)
 

@@ -249,7 +249,7 @@ export default function DoctorProfileView({ onLogout, onOpenPlans }: Props) {
           <div className="bg-white border border-gray-border rounded-[14px] p-5 md:col-span-2">
             <div className="text-[13px] font-semibold mb-1">Sincronizar con tu calendario</div>
             <div className="text-xs text-text-muted mb-4">
-              Ves tus turnos junto con el resto de tus eventos en Google Calendar, Apple Calendar u Outlook. Los cambios que hagas en Tecito se reflejan automáticamente cada pocas horas.
+              Ves tus turnos junto con el resto de tus eventos en Google Calendar, Apple Calendar u Outlook. Los cambios que hagas en Lapacho se reflejan automáticamente cada pocas horas.
             </div>
             <CalendarSync bookingCode={profile?.booking_code || null} />
           </div>
@@ -436,7 +436,7 @@ function CalendarSync({ bookingCode }: { bookingCode: string | null }) {
 
   // Cleaner URL through Vercel proxy → transparently forwards to the Supabase edge fn.
   // Falls back to the direct Supabase URL when running locally on Vite dev server.
-  // Uses the canonical public URL (tecito.com.ar) so the calendar subscription
+  // Uses the canonical public URL (lapacho.app) so the calendar subscription
   // doesn't get bound to whatever domain the doctor happened to use when copying.
   const origin = window.location.origin
   const isLocal = origin.includes('localhost') || origin.includes('127.0.0.1')
@@ -486,7 +486,7 @@ function CalendarSync({ bookingCode }: { bookingCode: string | null }) {
       </a>
 
       <div className="mt-4 text-[11px] text-text-hint leading-[1.5]">
-        Es <strong>read-only</strong>: ves tus turnos en el calendario pero no podés editarlos desde ahí. Tecito es la fuente de verdad.
+        Es <strong>read-only</strong>: ves tus turnos en el calendario pero no podés editarlos desde ahí. Lapacho es la fuente de verdad.
       </div>
     </div>
   )

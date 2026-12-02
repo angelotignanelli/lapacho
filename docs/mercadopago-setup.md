@@ -80,7 +80,7 @@ curl -X POST https://api.mercadopago.com/preapproval_plan \
       "currency_id": "ARS",
       "free_trial": { "frequency": 14, "frequency_type": "days" }
     },
-    "back_url": "https://panel-medico-pied.vercel.app/planes?upgrade=success",
+    "back_url": "https://lapacho.app/planes?upgrade=success",
     "payment_methods_allowed": {
       "payment_types": [{"id": "credit_card"}],
       "payment_methods": []
@@ -100,7 +100,7 @@ curl -X POST https://api.mercadopago.com/preapproval_plan \
       "currency_id": "ARS",
       "free_trial": { "frequency": 14, "frequency_type": "days" }
     },
-    "back_url": "https://panel-medico-pied.vercel.app/planes?upgrade=success",
+    "back_url": "https://lapacho.app/planes?upgrade=success",
     "payment_methods_allowed": {
       "payment_types": [{"id": "credit_card"}],
       "payment_methods": []
@@ -139,7 +139,7 @@ MP_ACCESS_TOKEN          = APP_USR-... (prod) / TEST-... (dev)
 MP_WEBHOOK_SECRET        = <la Secret key del paso 4>
 MP_PLAN_ID_PRO           = <id del plan Pro que creaste>
 MP_PLAN_ID_CLINIC        = <id del plan Clinic que creaste>
-PUBLIC_SITE_URL          = https://panel-medico-pied.vercel.app
+PUBLIC_SITE_URL          = https://lapacho.app
 SUPABASE_SERVICE_ROLE_KEY = <ya debería estar, pero verificá>
 ```
 
@@ -151,7 +151,7 @@ supabase secrets set \
   MP_WEBHOOK_SECRET="..." \
   MP_PLAN_ID_PRO="..." \
   MP_PLAN_ID_CLINIC="..." \
-  PUBLIC_SITE_URL="https://panel-medico-pied.vercel.app"
+  PUBLIC_SITE_URL="https://lapacho.app"
 ```
 
 ### En Vercel

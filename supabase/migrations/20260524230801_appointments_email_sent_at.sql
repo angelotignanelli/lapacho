@@ -1,4 +1,4 @@
--- Tecito — track when the booking confirmation emails were sent.
+-- Lapacho — track when the booking confirmation emails were sent.
 --
 -- The /api/send-booking-confirmation endpoint will start being triggered
 -- by a Supabase Database Webhook on every INSERT into appointments, in

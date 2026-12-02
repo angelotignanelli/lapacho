@@ -1,11 +1,11 @@
-// Shared visual system for every Tecito transactional email.
+// Shared visual system for every Lapacho transactional email.
 //
-// Implements the hi-fi design tokens from design_handoff_emails_tecito:
+// Implements the hi-fi design tokens from design_handoff_emails_lapacho:
 //  - Paper cream background (#F5F2EC), forest green primary (#3B4A38).
 //  - Newsreader serif headings with italic accent words, Inter body,
 //    Geist Mono for eyebrows + monetary/time-like values.
 //  - Brand lockup: a 32px green disc with an italic "t" and a tea-dot,
-//    next to the "Tecito" wordmark in Newsreader italic.
+//    next to the "Lapacho" wordmark in Newsreader italic.
 //  - Info card on white surface with thin sand dividers between rows.
 //  - Dual CTAs (primary sage + secondary ghost with #C3CBBE border).
 //  - Founder-style signed footer with the small brand mark.
@@ -143,7 +143,7 @@ function BrandLockup() {
                   lineHeight: 1,
                 }}
               >
-                Tecito
+                Lapacho
               </span>
             </td>
           </tr>
@@ -209,7 +209,7 @@ function FounderFooter() {
                   lineHeight: 1,
                 }}
               >
-                Tecito
+                Lapacho
               </span>
             </td>
           </tr>

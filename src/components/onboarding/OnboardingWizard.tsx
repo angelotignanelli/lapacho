@@ -220,7 +220,7 @@ export default function OnboardingWizard({ firstName, lastName, onComplete }: Pr
 
         // The celebration screen takes a single `bookingCode` prop —
         // we feed it the slug when present so the URL preview reads
-        // "tecito.com.ar/p/angelo-tignanelli" instead of a hex blob.
+        // "lapacho.app/p/angelo-tignanelli" instead of a hex blob.
         const handle = profileWithCode?.booking_slug ?? profileWithCode?.booking_code
         if (handle) {
           setBookingCode(handle)
@@ -542,12 +542,12 @@ function BookingLinkReveal({
     setTimeout(() => setCopied(false), 2000)
   }
 
-  // Greeting falls back to a generic "¡Bienvenida a Tecito!" if firstName is
+  // Greeting falls back to a generic "¡Bienvenida a Lapacho!" if firstName is
   // missing. Same for the share text (drops the self-introduction).
   const safeFirstName = (firstName ?? '').trim()
   const greeting = safeFirstName
-    ? `¡Bienvenida a Tecito, ${safeFirstName}!`
-    : '¡Bienvenida a Tecito!'
+    ? `¡Bienvenida a Lapacho, ${safeFirstName}!`
+    : '¡Bienvenida a Lapacho!'
   const shareIntro = safeFirstName ? `Hola! Soy ${safeFirstName}. ` : 'Hola! '
   const shareText = encodeURIComponent(
     `${shareIntro}Si querés sacar un turno conmigo, podés hacerlo desde acá: ${publicUrl}`,

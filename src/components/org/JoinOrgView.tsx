@@ -49,7 +49,7 @@ export default function JoinOrgView({ inviteCode, onJoined, onSkip }: Props) {
           <div className="text-4xl mb-4">🏥</div>
           <div className="text-lg font-semibold mb-2">Te invitaron a una organizacion</div>
           <div className="text-sm text-text-muted mb-6">
-            Alguien te invito a unirte a su consultorio en Tecito. Al aceptar, vas a aparecer como medico dentro de su organizacion.
+            Alguien te invito a unirte a su consultorio en Lapacho. Al aceptar, vas a aparecer como medico dentro de su organizacion.
           </div>
 
           {error && (
