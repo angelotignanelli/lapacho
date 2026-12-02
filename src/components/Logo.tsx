@@ -53,7 +53,7 @@ export default function Logo({ variant = 'full', size = 28, inverse = false, cla
           >
             l
           </text>
-          <circle cx="38" cy="41" r="2.2" fill={fg} />
+          <circle cx="38" cy="37" r="2.2" fill={fg} />
         </svg>
       )}
       {variant !== 'mark' && (

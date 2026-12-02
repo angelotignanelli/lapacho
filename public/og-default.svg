@@ -47,7 +47,7 @@
     <circle cx="0" cy="0" r="110" fill="#3B4A38"/>
     <text x="-7" y="35" text-anchor="middle" font-family="'Newsreader', serif"
           font-size="120" font-style="italic" font-weight="700" fill="#F5F2EC">l</text>
-    <circle cx="20" cy="15" r="7.5" fill="#F5F2EC"/>
+    <circle cx="20" cy="2" r="7.5" fill="#F5F2EC"/>
   </g>
   <text x="990" y="420" text-anchor="middle" font-family="'Newsreader', serif"
         font-size="28" font-style="italic" fill="#F5F2EC">Lapacho</text>
